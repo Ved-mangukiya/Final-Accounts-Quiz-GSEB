@@ -1,0 +1,1675 @@
+[
+  {
+    "question": "Under which MAIN HEAD does the item 'Bank Overdraft' appear in the financial statements?",
+    "options": ["Shareholders’ Funds", "Non-Current Liabilities", "Current Liabilities", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Bank Overdraft' should be presented under which SUB-HEAD?",
+    "options": ["Trade Payables", "Short-term Borrowings", "Other Current Liabilities", "Cash and Cash Equivalents"],
+    "answer": "Short-term Borrowings",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does the item 'Bills Payable' appear in the financial statements?",
+    "options": ["Current Liabilities", "Non-Current Liabilities", "Assets", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Bills Payable' should be presented under which SUB-HEAD?",
+    "options": ["Trade Payables", "Other Current Liabilities", "Short-term Borrowings", "Reserves and Surplus"],
+    "answer": "Trade Payables",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does the item 'Outstanding Wages' appear in the financial statements?",
+    "options": ["Non-Current Liabilities", "Current Liabilities", "Assets", "Shareholders’ Funds"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Outstanding Wages' should be presented under which SUB-HEAD?",
+    "options": ["Short-term Provisions", "Long-term Provisions", "Trade Payables", "Other Current Liabilities"],
+    "answer": "Short-term Provisions",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does the item 'Proposed Dividend' appear?",
+    "options": ["Shareholders’ Funds", "Current Liabilities", "Non-Current Liabilities", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Proposed Dividend' should be presented under which SUB-HEAD?",
+    "options": ["Other Current Liabilities", "Short-term Provisions", "Reserves and Surplus", "Trade Payables"],
+    "answer": "Short-term Provisions",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Debenture Interest Accrued but not due' appear?",
+    "options": ["Shareholders’ Funds", "Non-Current Liabilities", "Current Liabilities", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Debenture Interest Accrued but not due' should be presented under which SUB-HEAD?",
+    "options": ["Short-term Borrowings", "Trade Payables", "Other Current Liabilities", "Employee Benefits Expense"],
+    "answer": "Other Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does '12% Debentures (Redeemable after 4 years)' appear?",
+    "options": ["Non-Current Liabilities", "Current Liabilities", "Shareholders’ Funds", "Revenue"],
+    "answer": "Non-Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'12% Debentures (Redeemable after 4 years)' should be presented under which SUB-HEAD?",
+    "options": ["Trade Payables", "Long-term Borrowings", "Deferred Tax Liabilities", "Short-term Borrowings"],
+    "answer": "Long-term Borrowings",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Provision for Gratuity (long-term)' appear?",
+    "options": ["Shareholders’ Funds", "Non-Current Liabilities", "Current Liabilities", "Revenue"],
+    "answer": "Non-Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Provision for Gratuity (long-term)' should be presented under which SUB-HEAD?",
+    "options": ["Short-term Provisions", "Long-term Provisions", "Trade Payables", "Other Current Liabilities"],
+    "answer": "Long-term Provisions",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Provision for Tax (current year)' appear?",
+    "options": ["Current Liabilities", "Non-Current Liabilities", "Shareholders’ Funds", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Provision for Tax (current year)' should be presented under which SUB-HEAD?",
+    "options": ["Long-term Provisions", "Short-term Provisions", "Trade Payables", "Reserves and Surplus"],
+    "answer": "Short-term Provisions",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Goodwill' appear?",
+    "options": ["Non-Current Assets", "Current Assets", "Shareholders’ Funds", "Current Liabilities"],
+    "answer": "Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Goodwill' should be presented under which SUB-HEAD?",
+    "options": ["Intangible Assets", "Tangible Assets", "Investments", "Other Current Assets"],
+    "answer": "Intangible Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Patents' appear?",
+    "options": ["Non-Current Assets", "Current Assets", "Revenue", "Current Liabilities"],
+    "answer": "Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Patents' should be presented under which SUB-HEAD?",
+    "options": ["Intangible Assets", "Capital Work-in-Progress", "Inventories", "Cash & Bank"],
+    "answer": "Intangible Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Plant and Machinery' appear?",
+    "options": ["Non-Current Assets", "Current Assets", "Current Liabilities", "Shareholders’ Funds"],
+    "answer": "Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Plant and Machinery' should be presented under which SUB-HEAD?",
+    "options": ["Property, Plant & Equipment", "Intangible Assets", "Inventories", "Trade Receivables"],
+    "answer": "Property, Plant & Equipment",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Furniture' appear?",
+    "options": ["Non-Current Assets", "Current Assets", "Shareholders’ Funds", "Revenue"],
+    "answer": "Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Furniture' should be presented under which SUB-HEAD?",
+    "options": ["Property, Plant & Equipment", "Other Current Assets", "Trade Receivables", "Cash at Bank"],
+    "answer": "Property, Plant & Equipment",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Investments (long-term)' appear?",
+    "options": ["Non-Current Assets", "Current Assets", "Current Liabilities", "Revenue"],
+    "answer": "Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Investments (long-term)' should be presented under which SUB-HEAD?",
+    "options": ["Non-current Investments", "Trade Receivables", "Cash & Cash Equivalents", "Other Expenses"],
+    "answer": "Non-current Investments",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Investments (short-term)' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Revenue", "Current Liabilities"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Investments (short-term)' should be presented under which SUB-HEAD?",
+    "options": ["Other Current Assets", "Inventories", "Intangible Assets", "Share Capital"],
+    "answer": "Other Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Bills Receivable' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Current Liabilities", "Revenue"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Bills Receivable' should be presented under which SUB-HEAD?",
+    "options": ["Trade Receivables", "Cash in Hand", "Inventories", "Other Expenses"],
+    "answer": "Trade Receivables",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Sundry Debtors' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Current Liabilities", "Revenue"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Sundry Debtors' should be presented under which SUB-HEAD?",
+    "options": ["Trade Receivables", "Inventories", "Intangible Assets", "Other Income"],
+    "answer": "Trade Receivables",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Closing Stock' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Shareholders’ Funds", "Current Liabilities"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Closing Stock' should be presented under which SUB-HEAD?",
+    "options": ["Inventories", "Trade Receivables", "Other Current Assets", "Cash at Bank"],
+    "answer": "Inventories",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Prepaid Insurance' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Shareholders’ Funds", "Current Liabilities"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Prepaid Insurance' should be presented under which SUB-HEAD?",
+    "options": ["Other Current Assets", "Inventories", "Cash in Hand", "Long-term Loans"],
+    "answer": "Other Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Accrued Income' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Current Liabilities", "Revenue"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Accrued Income' should be presented under which SUB-HEAD?",
+    "options": ["Other Current Assets", "Inventories", "Trade Receivables", "Long-term Provisions"],
+    "answer": "Other Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Cash at Bank' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Current Liabilities", "Shareholders’ Funds"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Cash at Bank' should be presented under which SUB-HEAD?",
+    "options": ["Cash & Cash Equivalents", "Other Current Assets", "Trade Receivables", "Inventories"],
+    "answer": "Cash & Cash Equivalents",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Cash in Hand' appear?",
+    "options": ["Current Assets", "Non-Current Assets", "Current Liabilities", "Shareholders’ Funds"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Cash in Hand' should be presented under which SUB-HEAD?",
+    "options": ["Cash & Cash Equivalents", "Trade Receivables", "Other Expenses", "Inventories"],
+    "answer": "Cash & Cash Equivalents",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Sales Returns' appear?",
+    "options": ["Revenue", "Current Liabilities", "Non-Current Assets", "Shareholders’ Funds"],
+    "answer": "Revenue",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Sales Returns' should be presented under which SUB-HEAD?",
+    "options": ["Revenue from Operations", "Other Income", "Inventories", "Trade Receivables"],
+    "answer": "Revenue from Operations",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Carriage Inward' appear?",
+    "options": ["Expenses", "Current Liabilities", "Non-Current Assets", "Revenue"],
+    "answer": "Expenses",
+    "category": "Trading Account"
+  },
+  {
+    "question": "'Carriage Inward' should be presented under which SUB-HEAD?",
+    "options": ["Other Expenses", "Finance Costs", "Employee Benefits", "Inventories"],
+    "answer": "Other Expenses",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Carriage Outward' appear?",
+    "options": ["Expenses", "Current Liabilities", "Non-Current Assets", "Revenue"],
+    "answer": "Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Carriage Outward' should be presented under which SUB-HEAD?",
+    "options": ["Other Expenses", "Trade Payables", "Inventories", "Reserves & Surplus"],
+    "answer": "Other Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Bad Debts' appear?",
+    "options": ["Expenses", "Current Assets", "Shareholders’ Funds", "Current Liabilities"],
+    "answer": "Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Bad Debts' should be presented under which SUB-HEAD?",
+    "options": ["Other Expenses", "Inventories", "Trade Receivables", "Other Income"],
+    "answer": "Other Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Bad Debts Recovered' appear?",
+    "options": ["Revenue", "Expenses", "Current Liabilities", "Shareholders’ Funds"],
+    "answer": "Revenue",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Bad Debts Recovered' should be presented under which SUB-HEAD?",
+    "options": ["Other Income", "Revenue from Operations", "Other Expenses", "Reserves and Surplus"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Interest on Bank Loan' appear?",
+    "options": ["Expenses", "Revenue", "Current Liabilities", "Non-Current Assets"],
+    "answer": "Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Interest on Bank Loan' should be presented under which SUB-HEAD?",
+    "options": ["Finance Costs", "Other Expenses", "Revenue from Operations", "Reserves"],
+    "answer": "Finance Costs",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Discount Allowed' appear?",
+    "options": ["Expenses", "Revenue", "Assets", "Shareholders’ Funds"],
+    "answer": "Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Discount Allowed' should be presented under which SUB-HEAD?",
+    "options": ["Other Expenses", "Employee Benefits Expense", "Finance Costs", "Inventories"],
+    "answer": "Other Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Discount Received' appear?",
+    "options": ["Revenue", "Expenses", "Assets", "Liabilities"],
+    "answer": "Revenue",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Discount Received' should be presented under which SUB-HEAD?",
+    "options": ["Other Income", "Revenue from Operations", "Other Expenses", "Cash and Cash Equivalents"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Depreciation on Machinery' appear?",
+    "options": ["Expenses", "Revenue", "Non-Current Assets", "Current Liabilities"],
+    "answer": "Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Depreciation on Machinery' should be presented under which SUB-HEAD?",
+    "options": ["Depreciation and Amortisation Expense", "Other Expenses", "Finance Costs", "Inventories"],
+    "answer": "Depreciation and Amortisation Expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Salaries' appear?",
+    "options": ["Expenses", "Revenue", "Assets", "Liabilities"],
+    "answer": "Expenses",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Salaries' should be presented under which SUB-HEAD?",
+    "options": ["Employee Benefits Expense", "Other Expenses", "Finance Costs", "Revenue from Operations"],
+    "answer": "Employee Benefits Expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Outstanding Rent' appear?",
+    "options": ["Expenses", "Revenue", "Liabilities", "Assets"],
+    "answer": "Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Outstanding Rent' should be presented under which SUB-HEAD?",
+    "options": ["Other Expenses", "Employee Benefits Expense", "Finance Costs", "Revenue from Operations"],
+    "answer": "Other Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "The two sides of a Balance Sheet are _______ and _______?",
+    "options": ["Assets and Liabilities", "Liabilities and Capital", "Equity & Liabilities and Assets", "Revenue and Expenses"],
+    "answer": "Equity & Liabilities and Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Revenue other than 'Revenue from Operations' is presented as _______?",
+    "options": ["Exceptional Items", "Other Income", "Trade Receivables", "Finance Costs"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Expense for wearing out of fixed assets is called _______?",
+    "options": ["Amortisation", "Provision", "Depreciation", "Reserve"],
+    "answer": "Depreciation",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Cash in hand is classified under ______ assets?",
+    "options": ["Current", "Non-Current", "Intangible", "Reserve"],
+    "answer": "Current",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Trade Payables appear under _______?",
+    "options": ["Current Assets", "Current Liabilities", "Non-Current Liabilities", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Inventories are presented under the main head _______?",
+    "options": ["Current Assets", "Non-Current Assets", "Liabilities", "Revenue"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Share Capital appears under _______?",
+    "options": ["Shareholders’ Funds", "Current Liabilities", "Revenue", "Assets"],
+    "answer": "Shareholders’ Funds",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Increase in finished goods closing stock is shown under 'Changes in _______'?",
+    "options": ["Inventories", "Receivables", "Reserves", "Cash Balance"],
+    "answer": "Inventories",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Employee salaries are grouped under _______?",
+    "options": ["Employee Benefits Expense", "Other Expenses", "Finance Costs", "Revenue from Operations"],
+    "answer": "Employee Benefits Expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Short-term obligations like bank overdraft are shown as _______?",
+    "options": ["Short-term Borrowings", "Long-term Borrowings", "Reserves", "Investments"],
+    "answer": "Short-term Borrowings",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Trade Receivables are part of Current Assets (True/False)?",
+    "options": ["True", "False"],
+    "answer": "True",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Goodwill is a current asset (True/False)?",
+    "options": ["True", "False"],
+    "answer": "False",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Long-term Borrowings are shown under Shareholders’ Funds (True/False)?",
+    "options": ["True", "False"],
+    "answer": "False",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Other Expenses can include carriage outward (True/False)?",
+    "options": ["True", "False"],
+    "answer": "True",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Provision for tax (current year) is a Long-term Provision (True/False)?",
+    "options": ["True", "False"],
+    "answer": "False",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Cash at Bank is a Non-current Asset (True/False)?",
+    "options": ["True", "False"],
+    "answer": "False",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Depreciation is shown in Statement of Profit and Loss (True/False)?",
+    "options": ["True", "False"],
+    "answer": "True",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Sales Returns are added to Sales to arrive at Revenue from Operations (True/False)?",
+    "options": ["True", "False"],
+    "answer": "False",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Bills Payable are a part of Trade Payables (True/False)?",
+    "options": ["True", "False"],
+    "answer": "True",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Closing Stock is deducted from Purchases in P&L (True/False)?",
+    "options": ["True", "False"],
+    "answer": "False",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which of the following is NOT an Expense in P&L?",
+    "options": ["Depreciation", "Salaries", "Trade Receivables", "Carriage Outward"],
+    "answer": "Trade Receivables",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "'Other Income' generally includes?",
+    "options": ["Interest Received", "Cost of Materials Consumed", "Purchases of Stock-in-Trade", "Wages"],
+    "answer": "Interest Received",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Finance Costs mainly include?",
+    "options": ["Interest on Borrowings", "Sales Commission", "Carriage Inward", "Discount Allowed"],
+    "answer": "Interest on Borrowings",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Change in inventories is computed using?",
+    "options": ["Opening & Closing Stock of FG/WIP", "Debtors and Creditors", "Cash at Bank", "Share Capital"],
+    "answer": "Opening & Closing Stock of FG/WIP",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Revenue from Operations primarily refers to?",
+    "options": ["Core business revenue", "Non-operating income", "Capital receipts", "Deferred revenue expenditure"],
+    "answer": "Core business revenue",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "In the 'Revenue' section, which sub-head completes the list? [Missing: 'Other Income']",
+    "options": ["Reserves", "Other Income", "Inventories", "Finance Costs"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "In the 'Expenses' section, which sub-head completes the list? [Missing: 'Finance Costs']",
+    "options": ["Other Expenses", "Finance Costs", "Inventories", "Trade Payables"],
+    "answer": "Finance Costs",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "In the 'Current Assets', which sub-head completes the list? [Missing: 'Cash & Cash Equivalents']",
+    "options": ["Inventories", "Cash & Cash Equivalents", "Trade Payables", "Reserves"],
+    "answer": "Cash & Cash Equivalents",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "In the 'Non-Current Assets', which sub-head completes the list? [Missing: 'Intangible Assets']",
+    "options": ["Intangible Assets", "Other Current Assets", "Revenue from Operations", "Reserves"],
+    "answer": "Intangible Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Provision for Tax' appear?",
+    "options": ["Current Liabilities", "Shareholders’ Funds", "Non-Current Assets", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Provision for Tax' should be presented under which SUB-HEAD?",
+    "options": ["Long-term Provisions", "Short-term Provisions", "Other Current Liabilities", "Reserves and Surplus"],
+    "answer": "Short-term Provisions",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Share Capital' appear?",
+    "options": ["Shareholders’ Funds", "Current Assets", "Revenue", "Current Liabilities"],
+    "answer": "Shareholders’ Funds",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Share Capital' is a part of which type of equity?",
+    "options": ["Owner’s Equity", "Current Assets", "Deferred Liabilities", "Inventories"],
+    "answer": "Owner’s Equity",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "'Reserves & Surplus' appear under which MAIN HEAD?",
+    "options": ["Shareholders’ Funds", "Current Liabilities", "Non-Current Liabilities", "Revenue"],
+    "answer": "Shareholders’ Funds",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Securities Premium Reserve is shown under?",
+    "options": ["Reserves & Surplus", "Trade Payables", "Current Assets", "Revenue"],
+    "answer": "Reserves & Surplus",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Under which MAIN HEAD does 'Long-term Borrowings' appear?",
+    "options": ["Non-Current Liabilities", "Current Liabilities", "Shareholders’ Funds", "Revenue"],
+    "answer": "Non-Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Example of Long-term Borrowings?",
+    "options": ["Debentures", "Bills Payable", "Bank Overdraft", "Sundry Creditors"],
+    "answer": "Debentures",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Deferred Tax Liabilities appear under?",
+    "options": ["Non-Current Liabilities", "Current Liabilities", "Assets", "Revenue"],
+    "answer": "Non-Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is a Non-Current Liability?",
+    "options": ["Bank Loan (repayable after 5 years)", "Bills Payable", "Outstanding Wages", "Cash at Bank"],
+    "answer": "Bank Loan (repayable after 5 years)",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Trade Payables are shown under which MAIN HEAD?",
+    "options": ["Current Liabilities", "Non-Current Liabilities", "Assets", "Revenue"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Sundry Creditors fall under?",
+    "options": ["Trade Payables", "Trade Receivables", "Cash & Cash Equivalents", "Inventories"],
+    "answer": "Trade Payables",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Short-term Provisions may include?",
+    "options": ["Provision for Tax", "Proposed Dividend", "Outstanding Wages", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Goodwill is classified as?",
+    "options": ["Intangible Asset", "Tangible Asset", "Current Asset", "Liability"],
+    "answer": "Intangible Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Plant & Machinery is classified under?",
+    "options": ["Property, Plant & Equipment", "Intangible Assets", "Current Liabilities", "Trade Payables"],
+    "answer": "Property, Plant & Equipment",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Capital Work-in-Progress is part of?",
+    "options": ["Non-Current Assets", "Current Assets", "Liabilities", "Revenue"],
+    "answer": "Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Non-current Investments include?",
+    "options": ["Shares in another company (held long-term)", "Bills Receivable", "Sundry Debtors", "Cash at Bank"],
+    "answer": "Shares in another company (held long-term)",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Current Investments are shown under?",
+    "options": ["Current Assets", "Non-Current Assets", "Liabilities", "Revenue"],
+    "answer": "Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Inventories include?",
+    "options": ["Closing Stock of Goods", "Raw Materials", "Work-in-Progress", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Trade Receivables consist of?",
+    "options": ["Sundry Debtors and Bills Receivable", "Bills Payable", "Creditors", "Cash in Hand"],
+    "answer": "Sundry Debtors and Bills Receivable",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Cash in Hand is part of?",
+    "options": ["Cash & Cash Equivalents", "Inventories", "Other Current Assets", "Share Capital"],
+    "answer": "Cash & Cash Equivalents",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Prepaid Insurance is?",
+    "options": ["Other Current Asset", "Inventory", "Trade Payable", "Finance Cost"],
+    "answer": "Other Current Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Accrued Income is classified as?",
+    "options": ["Other Current Asset", "Other Current Liability", "Long-term Provision", "Depreciation"],
+    "answer": "Other Current Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT a Current Asset?",
+    "options": ["Bills Receivable", "Sundry Debtors", "Plant and Machinery", "Cash in Hand"],
+    "answer": "Plant and Machinery",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Profit Before Tax appears in which statement?",
+    "options": ["Statement of Profit & Loss", "Balance Sheet", "Notes to Accounts", "Trial Balance"],
+    "answer": "Statement of Profit & Loss",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Provision for Tax is deducted from?",
+    "options": ["Profit Before Tax", "Cash in Hand", "Reserves", "Share Capital"],
+    "answer": "Profit Before Tax",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Earnings Per Share is calculated in?",
+    "options": ["Statement of Profit & Loss", "Balance Sheet", "Cash Flow Statement", "Notes to Accounts"],
+    "answer": "Statement of Profit & Loss",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is an example of Other Income?",
+    "options": ["Interest Received", "Wages", "Salaries", "Purchases"],
+    "answer": "Interest Received",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is NOT an operating expense?",
+    "options": ["Rent", "Salaries", "Commission", "Gain on Sale of Asset"],
+    "answer": "Gain on Sale of Asset",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Carriage Outward is treated as?",
+    "options": ["Other Expense", "Finance Cost", "Employee Benefit", "Revenue"],
+    "answer": "Other Expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Carriage Inward is treated as?",
+    "options": ["Other Expense", "Direct Cost (included in Purchases)", "Revenue", "Finance Cost"],
+    "answer": "Direct Cost (included in Purchases)",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which item reduces Revenue from Operations?",
+    "options": ["Sales Returns", "Discount Received", "Salaries", "Rent"],
+    "answer": "Sales Returns",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which item is shown in Finance Costs?",
+    "options": ["Interest on Bank Loan", "Salaries", "Rent", "Commission"],
+    "answer": "Interest on Bank Loan",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is NOT a Finance Cost?",
+    "options": ["Interest Paid", "Bank Charges", "Discount Allowed", "Debenture Interest"],
+    "answer": "Discount Allowed",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Provision for Depreciation is shown as?",
+    "options": ["Expense in P&L", "Deduction from Asset Value", "Either of the above (depending on adjustment)", "None"],
+    "answer": "Either of the above (depending on adjustment)",
+    "category": "Profit and Loss/Balance Sheet"
+  },
+  {
+    "question": "Revenue from Operations includes?",
+    "options": ["Sales of Goods/Services", "Profit on Sale of Fixed Assets", "Dividend Received", "Rent Received"],
+    "answer": "Sales of Goods/Services",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is shown under Other Expenses?",
+    "options": ["Bad Debts", "Carriage Outward", "Discount Allowed", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Deferred Tax Assets are shown under?",
+    "options": ["Non-Current Assets", "Current Assets", "Non-Current Liabilities", "Current Liabilities"],
+    "answer": "Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Cash at Bank is shown under?",
+    "options": ["Current Assets → Cash & Cash Equivalents", "Non-Current Assets", "Non-Current Liabilities", "Revenue"],
+    "answer": "Current Assets → Cash & Cash Equivalents",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Provision for Gratuity (long-term) is classified under?",
+    "options": ["Non-Current Liabilities → Long-term Provisions", "Current Liabilities → Short-term Provisions", "Revenue", "Assets"],
+    "answer": "Non-Current Liabilities → Long-term Provisions",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Depreciation is?",
+    "options": ["Non-cash expense", "Cash expense", "Revenue reserve", "Liability"],
+    "answer": "Non-cash expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is a Non-Current Asset?",
+    "options": ["Furniture", "Plant & Machinery", "Patents", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Inventories include which?",
+    "options": ["Raw Materials", "Work-in-Progress", "Finished Goods", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is shown under Reserves & Surplus?",
+    "options": ["General Reserve", "Securities Premium", "Surplus (P&L Balance)", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Provision for Tax appears in which statement?",
+    "options": ["Balance Sheet (Current Liability)", "Trading A/c", "Cash Flow Statement", "Notes only"],
+    "answer": "Balance Sheet (Current Liability)",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Depreciation reduces?",
+    "options": ["Value of Fixed Assets", "Profit", "Both of the above", "None"],
+    "answer": "Both of the above",
+    "category": "Profit and Loss/Balance Sheet"
+  },
+  {
+    "question": "Which of the following is NOT an Asset?",
+    "options": ["Plant", "Debtors", "Creditors", "Investments"],
+    "answer": "Creditors",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is NOT a Liability?",
+    "options": ["Bank Loan", "Debentures", "Bills Payable", "Bills Receivable"],
+    "answer": "Bills Receivable",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is shown as Intangible Asset?",
+    "options": ["Patents", "Goodwill", "Trademarks", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Earnings Per Share is calculated as?",
+    "options": ["Net Profit / Number of Shares", "Share Capital / Net Profit", "Dividend / Net Profit", "Reserves / Net Profit"],
+    "answer": "Net Profit / Number of Shares",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of the following is a Current Liability?",
+    "options": ["Bank Overdraft", "Bills Payable", "Outstanding Expenses", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is a Current Asset?",
+    "options": ["Sundry Debtors", "Cash in Hand", "Bills Receivable", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is NOT an Intangible Asset?",
+    "options": ["Goodwill", "Patents", "Plant & Machinery", "Trademarks"],
+    "answer": "Plant & Machinery",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which account is prepared to find out Gross Profit?",
+    "options": ["Trading Account", "P&L Account", "Balance Sheet", "Cash Book"],
+    "answer": "Trading Account",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which account is prepared to find out Net Profit?",
+    "options": ["Profit & Loss Account", "Balance Sheet", "Cash Book", "Journal"],
+    "answer": "Profit & Loss Account",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Where is Gross Profit transferred?",
+    "options": ["Credit side of P&L A/c", "Debit side of P&L A/c", "Liability side of Balance Sheet", "Asset side of Balance Sheet"],
+    "answer": "Credit side of P&L A/c",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Where is Net Profit transferred?",
+    "options": ["Capital A/c (Balance Sheet)", "Asset side of Balance Sheet", "Trading A/c", "Notes to Accounts"],
+    "answer": "Capital A/c (Balance Sheet)",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Wages are recorded in?",
+    "options": ["Trading Account", "P&L Account", "Balance Sheet", "Cash Flow Statement"],
+    "answer": "Trading Account",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Salaries are recorded in?",
+    "options": ["Profit & Loss Account", "Trading Account", "Balance Sheet", "Cash Flow Statement"],
+    "answer": "Profit & Loss Account",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Bad Debts are recorded in?",
+    "options": ["Profit & Loss Account (Expense)", "Trading Account", "Balance Sheet (Liability)", "Capital Account"],
+    "answer": "Profit & Loss Account (Expense)",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Discount Allowed is shown as?",
+    "options": ["Expense in P&L A/c", "Deduction from Credit Sales", "Liability", "Reserve"],
+    "answer": "Expense in P&L A/c",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Discount Received is shown as?",
+    "options": ["Other Income", "Expense", "Liability", "Asset"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Interest on Loan is shown as?",
+    "options": ["Finance Cost", "Other Expense", "Current Liability", "Asset"],
+    "answer": "Finance Cost",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Interest Received is shown as?",
+    "options": ["Other Income", "Finance Cost", "Other Expense", "Current Liability"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Closing Stock is recorded in?",
+    "options": ["Trading Account & Balance Sheet", "P&L Account only", "Balance Sheet only", "Journal only"],
+    "answer": "Trading Account & Balance Sheet",
+    "category": "Trading Account/Balance Sheet"
+  },
+  {
+    "question": "Outstanding Rent is?",
+    "options": ["Current Liability", "Non-Current Liability", "Asset", "Revenue"],
+    "answer": "Current Liability",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Prepaid Expenses are?",
+    "options": ["Current Asset", "Current Liability", "Non-Current Asset", "Non-Current Liability"],
+    "answer": "Current Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Accrued Income is?",
+    "options": ["Current Asset", "Current Liability", "Non-Current Asset", "Non-Current Liability"],
+    "answer": "Current Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Depreciation is shown in?",
+    "options": ["Debit side of P&L A/c", "Credit side of P&L A/c", "Balance Sheet (Liability)", "Balance Sheet (Asset)"],
+    "answer": "Debit side of P&L A/c",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Provision for Depreciation is shown in?",
+    "options": ["Balance Sheet as deduction from Assets", "Debit side of P&L A/c", "Credit side of P&L A/c", "Liability side"],
+    "answer": "Balance Sheet as deduction from Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Bank Overdraft is a?",
+    "options": ["Current Liability", "Current Asset", "Non-Current Asset", "Revenue"],
+    "answer": "Current Liability",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Bills Receivable is a?",
+    "options": ["Current Asset", "Current Liability", "Revenue", "Expense"],
+    "answer": "Current Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Bills Payable is a?",
+    "options": ["Current Liability", "Current Asset", "Expense", "Revenue"],
+    "answer": "Current Liability",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is a Direct Expense?",
+    "options": ["Wages", "Carriage Inward", "Freight", "All of these"],
+    "answer": "All of these",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which of the following is an Indirect Expense?",
+    "options": ["Salaries", "Rent", "Commission", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Sales Returns are deducted from?",
+    "options": ["Sales", "Purchases", "Closing Stock", "Wages"],
+    "answer": "Sales",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Purchases Returns are deducted from?",
+    "options": ["Purchases", "Sales", "Closing Stock", "Wages"],
+    "answer": "Purchases",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Income Tax Paid is shown as?",
+    "options": ["Appropriation in P&L A/c", "Current Asset", "Current Liability", "Revenue"],
+    "answer": "Appropriation in P&L A/c",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Dividend Proposed is shown as?",
+    "options": ["Current Liability", "Shareholders’ Funds", "Non-Current Asset", "Current Asset"],
+    "answer": "Current Liability",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Capital Reserve is shown under?",
+    "options": ["Reserves & Surplus", "Share Capital", "Current Liability", "Current Asset"],
+    "answer": "Reserves & Surplus",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "General Reserve is shown under?",
+    "options": ["Reserves & Surplus", "Current Liability", "Current Asset", "Revenue"],
+    "answer": "Reserves & Surplus",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Securities Premium is shown under?",
+    "options": ["Reserves & Surplus", "Share Capital", "Current Liability", "Current Asset"],
+    "answer": "Reserves & Surplus",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Preliminary Expenses are shown as?",
+    "options": ["Other Non-Current Asset", "Current Asset", "Current Liability", "Expense in P&L"],
+    "answer": "Other Non-Current Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Goodwill written off is recorded in?",
+    "options": ["P&L A/c (Expense)", "Balance Sheet Asset Side", "Shareholders’ Funds", "Liability Side"],
+    "answer": "P&L A/c (Expense)",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Loss by Fire (uninsured) is recorded in?",
+    "options": ["P&L A/c", "Balance Sheet", "Cash Book", "Capital A/c"],
+    "answer": "P&L A/c",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Insurance Claim Received is recorded in?",
+    "options": ["Other Income", "Other Expense", "Current Liability", "Current Asset"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Interest on Debentures is recorded in?",
+    "options": ["Finance Cost (P&L)", "Other Expense", "Other Income", "Current Liability"],
+    "answer": "Finance Cost (P&L)",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Debentures issued at Discount?",
+    "options": ["Loss to be amortised", "Current Liability", "Current Asset", "Reserve"],
+    "answer": "Loss to be amortised",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Preliminary Expenses written off are shown in?",
+    "options": ["Debit side of P&L A/c", "Credit side of P&L A/c", "Reserves", "Balance Sheet Liability side"],
+    "answer": "Debit side of P&L A/c",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Outstanding Expenses are shown as?",
+    "options": ["Current Liability", "Non-Current Liability", "Current Asset", "Non-Current Asset"],
+    "answer": "Current Liability",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Accrued Income is shown as?",
+    "options": ["Current Asset", "Current Liability", "Non-Current Asset", "Non-Current Liability"],
+    "answer": "Current Asset",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following reduces Net Profit?",
+    "options": ["Depreciation", "Salaries", "Rent", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of the following increases Net Profit?",
+    "options": ["Discount Received", "Interest Received", "Bad Debts Recovered", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Dividend Paid is recorded as?",
+    "options": ["Appropriation of Profit", "Current Liability", "Expense", "Asset"],
+    "answer": "Appropriation of Profit",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Proposed Dividend is shown in Balance Sheet under?",
+    "options": ["Current Liabilities", "Non-Current Liabilities", "Shareholders’ Funds", "Assets"],
+    "answer": "Current Liabilities",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Bonus Shares issued are shown under?",
+    "options": ["Share Capital", "Reserves", "Current Liabilities", "Current Assets"],
+    "answer": "Share Capital",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Interim Dividend is shown as?",
+    "options": ["Appropriation in P&L", "Current Liability", "Non-Current Asset", "Revenue"],
+    "answer": "Appropriation in P&L",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Calls-in-Arrear is shown as?",
+    "options": ["Deduction from Share Capital", "Current Liability", "Current Asset", "Revenue"],
+    "answer": "Deduction from Share Capital",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Calls-in-Advance is shown as?",
+    "options": ["Current Liability", "Current Asset", "Deduction from Reserves", "Revenue"],
+    "answer": "Current Liability",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Share Forfeiture A/c balance is shown under?",
+    "options": ["Share Capital (Added)", "Current Liability", "Current Asset", "Reserve"],
+    "answer": "Share Capital (Added)",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Preliminary Expenses (not written off) are shown under?",
+    "options": ["Other Non-Current Assets", "Current Assets", "Current Liabilities", "Reserves"],
+    "answer": "Other Non-Current Assets",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is a fictitious asset?",
+    "options": ["Preliminary Expenses", "Discount on Issue of Shares", "Loss on Issue of Debentures", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Bank Loan (repayable after 10 years) is shown under?",
+    "options": ["Long-term Borrowings", "Short-term Borrowings", "Current Liabilities", "Current Assets"],
+    "answer": "Long-term Borrowings",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Bank Loan (repayable within 1 year) is shown under?",
+    "options": ["Short-term Borrowings", "Long-term Borrowings", "Current Assets", "Reserves"],
+    "answer": "Short-term Borrowings",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is NOT shown in Balance Sheet?",
+    "options": ["Gross Profit", "Share Capital", "Reserves & Surplus", "Plant & Machinery"],
+    "answer": "Gross Profit",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is shown in Balance Sheet?",
+    "options": ["Cash in Hand", "Creditors", "Investments", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is NOT an Expense?",
+    "options": ["Salaries", "Rent", "Interest on Loan", "Share Capital"],
+    "answer": "Share Capital",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is NOT an Income?",
+    "options": ["Discount Received", "Interest Received", "Dividend Received", "Wages"],
+    "answer": "Wages",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Wages are?",
+    "options": ["Direct Expense", "Indirect Expense", "Income", "Liability"],
+    "answer": "Direct Expense",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Carriage Outward is?",
+    "options": ["Indirect Expense", "Direct Expense", "Income", "Liability"],
+    "answer": "Indirect Expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Rent is?",
+    "options": ["Indirect Expense", "Direct Expense", "Income", "Asset"],
+    "answer": "Indirect Expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Rent Received is?",
+    "options": ["Other Income", "Expense", "Liability", "Current Asset"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is shown under Employee Benefits Expense?",
+    "options": ["Wages", "Salaries", "Bonus", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of the following is a Finance Cost?",
+    "options": ["Interest on Bank Loan", "Interest on Debentures", "Bank Charges", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is NOT shown in Trading Account?",
+    "options": ["Purchases", "Sales", "Closing Stock", "Salaries"],
+    "answer": "Salaries",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which of the following is NOT part of P&L A/c?",
+    "options": ["Gross Profit", "Discount Allowed", "Bad Debts", "Share Capital"],
+    "answer": "Share Capital",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is NOT part of Balance Sheet?",
+    "options": ["Plant & Machinery", "Share Capital", "Closing Stock", "Gross Profit"],
+    "answer": "Gross Profit",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following appears on liability side of Balance Sheet?",
+    "options": ["Share Capital", "Reserves & Surplus", "Long-term Borrowings", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following appears on asset side of Balance Sheet?",
+    "options": ["Plant & Machinery", "Furniture", "Cash in Hand", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Gross Profit = ?",
+    "options": ["Sales – COGS", "Sales – Expenses", "Net Profit – Expenses", "Revenue – Liabilities"],
+    "answer": "Sales – COGS",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Net Profit = ?",
+    "options": ["Gross Profit – Indirect Expenses + Other Incomes", "Gross Profit – Direct Expenses", "Capital – Liabilities", "Assets – Liabilities"],
+    "answer": "Gross Profit – Indirect Expenses + Other Incomes",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of the following decreases Gross Profit?",
+    "options": ["Purchases Returns", "Sales", "Carriage Inward", "Purchases"],
+    "answer": "Purchases",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which of the following decreases Net Profit?",
+    "options": ["Salaries", "Rent", "Depreciation", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of the following increases Net Profit?",
+    "options": ["Discount Received", "Interest Received", "Bad Debts Recovered", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of the following items does NOT appear in Final Accounts?",
+    "options": ["Gross Profit", "Net Profit", "Reserves", "Journal Entry"],
+    "answer": "Journal Entry",
+    "category": "Final Accounts"
+  },
+  {
+    "question": "Balance Sheet shows?",
+    "options": ["Assets, Liabilities & Capital", "Incomes & Expenses", "Trading results", "Trial Balance"],
+    "answer": "Assets, Liabilities & Capital",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is shown on the debit side of Trading Account?",
+    "options": ["Purchases", "Wages", "Carriage Inward", "All of these"],
+    "answer": "All of these",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which of the following is shown on the credit side of Trading Account?",
+    "options": ["Sales", "Closing Stock", "Both (a) & (b)", "Wages"],
+    "answer": "Both (a) & (b)",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which side of Trading A/c shows Gross Profit?",
+    "options": ["Credit Side", "Debit Side", "Both sides", "None"],
+    "answer": "Credit Side",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Gross Loss is shown on?",
+    "options": ["Debit Side of P&L A/c", "Credit Side of P&L A/c", "Asset Side of Balance Sheet", "Liability Side of Balance Sheet"],
+    "answer": "Debit Side of P&L A/c",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Net Profit is transferred to?",
+    "options": ["Capital A/c", "Liability Side", "Asset Side", "Current Liabilities"],
+    "answer": "Capital A/c",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Net Loss is transferred to?",
+    "options": ["Capital A/c (debit side)", "Reserves", "Asset Side", "Liability Side"],
+    "answer": "Capital A/c (debit side)",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Closing Stock is valued at?",
+    "options": ["Cost Price or Market Price whichever is lower", "Market Price", "Cost Price", "Selling Price"],
+    "answer": "Cost Price or Market Price whichever is lower",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Opening Stock is shown on?",
+    "options": ["Debit side of Trading A/c", "Credit side of Trading A/c", "Asset Side", "Liability Side"],
+    "answer": "Debit side of Trading A/c",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which is a Direct Expense?",
+    "options": ["Wages", "Carriage Inward", "Power & Fuel", "All of these"],
+    "answer": "All of these",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which is an Indirect Expense?",
+    "options": ["Rent", "Commission", "Salaries", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Income from Investments is shown in?",
+    "options": ["Other Income", "Finance Cost", "Other Expense", "Current Liability"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Interest Received is part of?",
+    "options": ["Other Income", "Revenue from Operations", "Reserves", "Liabilities"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Debenture Interest is shown under?",
+    "options": ["Finance Costs", "Other Expenses", "Other Income", "Current Liabilities"],
+    "answer": "Finance Costs",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is NOT an Operating Expense?",
+    "options": ["Salaries", "Rent", "Depreciation", "Profit on Sale of Asset"],
+    "answer": "Profit on Sale of Asset",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of the following is Capital Expenditure?",
+    "options": ["Purchase of Machinery", "Repairs of Machinery (major overhaul)", "Installation Charges of Machinery", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of the following is Revenue Expenditure?",
+    "options": ["Salaries", "Rent", "Repairs & Maintenance", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is Capital Receipt?",
+    "options": ["Sale of Fixed Assets", "Issue of Shares", "Long-term Loans Taken", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is Revenue Receipt?",
+    "options": ["Sale of Goods", "Rent Received", "Commission Received", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is NOT a Current Liability?",
+    "options": ["Bank Overdraft", "Bills Payable", "Long-term Debentures", "Outstanding Expenses"],
+    "answer": "Long-term Debentures",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is NOT a Current Asset?",
+    "options": ["Sundry Debtors", "Bills Receivable", "Plant & Machinery", "Cash at Bank"],
+    "answer": "Plant & Machinery",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is shown as Long-term Provision?",
+    "options": ["Provision for Gratuity", "Provision for Tax (Current)", "Outstanding Wages", "Proposed Dividend"],
+    "answer": "Provision for Gratuity",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is shown as Short-term Provision?",
+    "options": ["Provision for Tax", "Outstanding Wages", "Proposed Dividend", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which side of Balance Sheet shows Capital?",
+    "options": ["Liability Side", "Asset Side", "Both", "None"],
+    "answer": "Liability Side",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Balance Sheet is prepared?",
+    "options": ["At the end of accounting year", "At the beginning of year", "Daily", "Weekly"],
+    "answer": "At the end of accounting year",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Balance Sheet is prepared to show?",
+    "options": ["Financial Position", "Profit", "Loss", "Sales"],
+    "answer": "Financial Position",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Trading & P&L A/c is prepared to find?",
+    "options": ["Profit or Loss", "Assets & Liabilities", "Capital", "Reserves"],
+    "answer": "Profit or Loss",
+    "category": "Trading Account/Profit and Loss"
+  },
+  {
+    "question": "Which of these is NOT shown in Trading A/c?",
+    "options": ["Sales", "Purchases", "Closing Stock", "Salaries"],
+    "answer": "Salaries",
+    "category": "Trading Account"
+  },
+  {
+    "question": "Which of these appears on Credit Side of P&L A/c?",
+    "options": ["Gross Profit b/d", "Other Income", "Both (a) & (b)", "Salaries"],
+    "answer": "Both (a) & (b)",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these appears on Debit Side of P&L A/c?",
+    "options": ["Salaries", "Rent", "Depreciation", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Provision for Doubtful Debts is deducted from?",
+    "options": ["Sundry Debtors", "Bills Payable", "Bank Loan", "Reserves"],
+    "answer": "Sundry Debtors",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is NOT an Expense?",
+    "options": ["Discount Allowed", "Bad Debts", "Discount Received", "Rent"],
+    "answer": "Discount Received",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is shown in Reserves & Surplus?",
+    "options": ["Securities Premium", "General Reserve", "Surplus (Profit Balance)", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Depreciation reduces?",
+    "options": ["Profit", "Asset Value", "Both", "None"],
+    "answer": "Both",
+    "category": "Profit and Loss/Balance Sheet"
+  },
+  {
+    "question": "Which is an Asset?",
+    "options": ["Debtors", "Cash", "Plant & Machinery", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is a Liability?",
+    "options": ["Creditors", "Bills Payable", "Bank Loan", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT an Asset?",
+    "options": ["Patents", "Furniture", "Bills Payable", "Goodwill"],
+    "answer": "Bills Payable",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT a Liability?",
+    "options": ["Debtors", "Creditors", "Bills Payable", "Bank Loan"],
+    "answer": "Debtors",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is a Tangible Asset?",
+    "options": ["Plant & Machinery", "Furniture", "Buildings", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is an Intangible Asset?",
+    "options": ["Goodwill", "Patents", "Trademarks", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT an Expense in P&L?",
+    "options": ["Carriage Outward", "Salaries", "Sales", "Rent"],
+    "answer": "Sales",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these reduces Shareholders’ Funds?",
+    "options": ["Net Loss", "Dividend Paid", "Preliminary Expenses", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT part of Shareholders’ Funds?",
+    "options": ["Share Capital", "Reserves & Surplus", "Long-term Borrowings", "Surplus in P&L"],
+    "answer": "Long-term Borrowings",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is NOT shown in Current Liabilities?",
+    "options": ["Trade Payables", "Short-term Borrowings", "Long-term Debentures", "Proposed Dividend"],
+    "answer": "Long-term Debentures",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT shown in Non-Current Assets?",
+    "options": ["Plant & Machinery", "Patents", "Sundry Debtors", "Capital Work-in-Progress"],
+    "answer": "Sundry Debtors",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which appears under Current Assets?",
+    "options": ["Inventories", "Trade Receivables", "Cash in Hand", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT included in Inventories?",
+    "options": ["Raw Material", "WIP", "Finished Goods", "Plant"],
+    "answer": "Plant",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is an example of Other Expenses?",
+    "options": ["Bad Debts", "Carriage Outward", "Discount Allowed", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is an example of Other Income?",
+    "options": ["Discount Received", "Rent Received", "Interest Received", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is NOT Finance Cost?",
+    "options": ["Interest on Loan", "Debenture Interest", "Bank Charges", "Dividend Paid"],
+    "answer": "Dividend Paid",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Dividend Paid is?",
+    "options": ["Appropriation of Profit", "Expense", "Liability", "Asset"],
+    "answer": "Appropriation of Profit",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Dividend Received is?",
+    "options": ["Other Income", "Expense", "Liability", "Current Asset"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Loss on Sale of Asset is?",
+    "options": ["Other Expense", "Finance Cost", "Employee Expense", "Liability"],
+    "answer": "Other Expense",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Profit on Sale of Asset is?",
+    "options": ["Other Income", "Revenue from Operations", "Reserves", "Liability"],
+    "answer": "Other Income",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is shown under 'Changes in Inventories'?",
+    "options": ["Opening & Closing Stock Difference", "Debtors", "Creditors", "Cash in Hand"],
+    "answer": "Opening & Closing Stock Difference",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is NOT shown in Finance Costs?",
+    "options": ["Interest Paid", "Bank Charges", "Discount Allowed", "Debenture Interest"],
+    "answer": "Discount Allowed",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which of these is an Employee Benefit Expense?",
+    "options": ["Salaries", "Wages", "Bonus", "All of these"],
+    "answer": "All of these",
+    "category": "Profit and Loss"
+  },
+  {
+    "question": "Which is shown under Current Liabilities?",
+    "options": ["Bills Payable", "Bank Overdraft", "Proposed Dividend", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is shown under Non-Current Liabilities?",
+    "options": ["Debentures", "Long-term Bank Loan", "Provision for Gratuity", "All of these"],
+    "answer": "All of these",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which is NOT a Current Asset?",
+    "options": ["Inventories", "Trade Receivables", "Cash", "Goodwill"],
+    "answer": "Goodwill",
+    "category": "Balance Sheet"
+  },
+  {
+    "question": "Which of these is added to Share Capital?",
+    "options": ["Securities Premium", "Share Forfeiture", "Capital Reserve", "All of these"],
+        "answer": "All of these"
+      }
+    ]

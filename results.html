@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Results - Unify X Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <meta name="theme-color" content="#667eea">
+</head>
+<body>
+    <div class="mobile-container">
+        <!-- Header -->
+        <header class="results-header">
+            <div class="brand-mini">
+                <img src="logo.png" alt="Logo" class="logo-mini">
+                <span>Unify X Project</span>
+            </div>
+            <h1>📊 Quiz Results</h1>
+        </header>
+
+        <!-- Performance Overview -->
+        <div class="performance-overview">
+            <div class="score-showcase">
+                <div class="main-score">
+                    <span id="main-percentage">0%</span>
+                    <div class="score-label">Overall Score</div>
+                </div>
+                <div class="performance-ring" id="performance-ring">
+                    <svg width="120" height="120">
+                        <circle cx="60" cy="60" r="50" fill="none" stroke="#e9ecef" stroke-width="8"/>
+                        <circle cx="60" cy="60" r="50" fill="none" stroke="#667eea" stroke-width="8" 
+                                stroke-dasharray="314" stroke-dashoffset="314" id="progress-circle"/>
+                    </svg>
+                    <div class="ring-center">
+                        <span id="ring-percentage">0%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quick-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="correct-count">0</span>
+                        <span class="stat-label">Correct</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">❌</div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="incorrect-count">0</span>
+                        <span class="stat-label">Incorrect</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">⏭️</div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="skipped-count">0</span>
+                        <span class="stat-label">Skipped</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="time-taken">--:--</span>
+                        <span class="stat-label">Time</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Badge -->
+        <div class="achievement-card" id="achievement-card">
+            <!-- Dynamic achievement content -->
+        </div>
+
+        <!-- Detailed Analysis -->
+        <div class="analysis-section">
+            <h3>📈 Performance Analysis</h3>
+            
+            <!-- Category Performance -->
+            <div class="category-analysis" id="category-analysis">
+                <!-- Populated by JavaScript -->
+            </div>
+
+            <!-- Streak Analysis -->
+            <div class="streak-analysis" id="streak-analysis">
+                <div class="streak-item">
+                    <span class="streak-label">Best Streak</span>
+                    <span class="streak-value" id="best-streak">0</span>
+                </div>
+                <div class="streak-item">
+                    <span class="streak-label">Current Streak</span>
+                    <span class="streak-value" id="current-streak">0</span>
+                </div>
+                <div class="streak-item">
+                    <span class="streak-label">Accuracy Rate</span>
+                    <span class="streak-value" id="accuracy-rate">0%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Charts Section -->
+        <div class="charts-section">
+            <!-- Performance Chart -->
+            <div class="chart-container">
+                <h4>📊 Answer Distribution</h4>
+                <canvas id="performanceChart" width="300" height="300"></canvas>
+            </div>
+
+            <!-- Category Chart -->
+            <div class="chart-container" id="category-chart-container">
+                <h4>📚 Category Performance</h4>
+                <canvas id="categoryChart" width="300" height="200"></canvas>
+            </div>
+
+            <!-- Progress Chart -->
+            <div class="chart-container" id="progress-chart-container" style="display: none;">
+                <h4>📈 Progress Over Time</h4>
+                <canvas id="progressChart" width="300" height="200"></canvas>
+            </div>
+        </div>
+
+        <!-- Improvement Suggestions -->
+        <div class="improvement-section" id="improvement-section">
+            <h3>💡 Improvement Suggestions</h3>
+            <div class="suggestions-list" id="suggestions-list">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="action-grid">
+            <button id="retake-quiz" class="action-card retake">
+                <div class="action-icon">🔄</div>
+                <div class="action-text">Retake Quiz</div>
+            </button>
+            <button id="review-wrong" class="action-card review">
+                <div class="action-icon">📝</div>
+                <div class="action-text">Review Mistakes</div>
+            </button>
+            <button id="share-results" class="action-card share">
+                <div class="action-icon">📤</div>
+                <div class="action-text">Share Results</div>
+            </button>
+            <button id="home-btn" class="action-card home">
+                <div class="action-icon">🏠</div>
+                <div class="action-text">New Quiz</div>
+            </button>
+        </div>
+
+        <!-- Historical Performance -->
+        <div class="history-section" id="history-section">
+            <h3>📊 Your Progress History</h3>
+            <div class="history-timeline" id="history-timeline">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>© 2025 Mangukiya Ved. All rights reserved.</p>
+            <p>Powered by <strong>Unify X Project</strong></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <script>
+        // Results page specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeResults();
+        });
+
+        function initializeResults() {
+            loadResultData();
+            createCharts();
+            displayAchievements();
+            showImprovementSuggestions();
+            displayHistory();
+            setupResultsEventListeners();
+        }
+
+        function loadResultData() {
+            const results = JSON.parse(localStorage.getItem('quizResults') || '[]');
+            const currentSession = JSON.parse(localStorage.getItem('currentQuizSession') || '{}');
+            
+            if (results.length === 0 && Object.keys(currentSession).length === 0) {
+                showNoResults();
+                return;
+            }
+
+            const latestResult = results[results.length - 1] || generateResultFromSession(currentSession);
+            displayMainResults(latestResult);
+        }
+
+        function generateResultFromSession(session) {
+            if (!session.userAnswers) return null;
+            
+            const correct = session.userAnswers.filter(a => a.isCorrect).length;
+            const total = session.userAnswers.length;
+            const percentage = total > 0 ? Math.round((correct / total) * 100) : 0;
+            
+            return {
+                percentage: percentage,
+                score: session.score || 0,
+                correct: correct,
+                incorrect: session.userAnswers.filter(a => !a.isCorrect && !a.skipped).length,
+                skipped: session.userAnswers.filter(a => a.skipped).length,
+                total: total,
+                timeTaken: session.timeTaken || '00:00',
+                categoryPerformance: calculateCategoryPerformance(session.userAnswers),
+                answers: session.userAnswers,
+                date: new Date().toISOString()
+            };
+        }
+
+        function displayMainResults(result) {
+            if (!result) return;
+
+            // Main percentage
+            document.getElementById('main-percentage').textContent = result.percentage + '%';
+            document.getElementById('ring-percentage').textContent = result.percentage + '%';
+            
+            // Animate progress ring
+            const circle = document.getElementById('progress-circle');
+            const circumference = 2 * Math.PI * 50;
+            const offset = circumference - (result.percentage / 100) * circumference;
+            circle.style.strokeDashoffset = offset;
+            
+            // Quick stats
+            document.getElementById('correct-count').textContent = result.correct || 0;
+            document.getElementById('incorrect-count').textContent = result.incorrect || 0;
+            document.getElementById('skipped-count').textContent = result.skipped || 0;
+            document.getElementById('time-taken').textContent = result.timeTaken || '--:--';
+            
+            // Category analysis
+            displayCategoryAnalysis(result.categoryPerformance);
+            
+            // Streak analysis
+            displayStreakAnalysis(result.answers);
+        }
+
+        function displayCategoryAnalysis(categoryPerformance) {
+            const container = document.getElementById('category-analysis');
+            if (!categoryPerformance) return;
+            
+            container.innerHTML = '';
+            Object.keys(categoryPerformance).forEach(category => {
+                const perf = categoryPerformance[category];
+                const percentage = Math.round((perf.correct / perf.total) * 100);
+                
+                const categoryDiv = document.createElement('div');
+                categoryDiv.className = 'category-item';
+                categoryDiv.innerHTML = `
+                    <div class="category-name">${category}</div>
+                    <div class="category-progress">
+                        <div class="category-bar">
+                            <div class="category-fill" style="width: ${percentage}%"></div>
+                        </div>
+                        <span class="category-percentage">${percentage}%</span>
+                    </div>
+                    <div class="category-stats">${perf.correct}/${perf.total}</div>
+                `;
+                container.appendChild(categoryDiv);
+            });
+        }
+
+        function displayStreakAnalysis(answers) {
+            if (!answers) return;
+            
+            let bestStreak = 0;
+            let currentStreak = 0;
+            let maxStreak = 0;
+            
+            answers.forEach(answer => {
+                if (answer.isCorrect) {
+                    currentStreak++;
+                    maxStreak = Math.max(maxStreak, currentStreak);
+                } else {
+                    bestStreak = Math.max(bestStreak, currentStreak);
+                    currentStreak = 0;
+                }
+            });
+            
+            bestStreak = Math.max(bestStreak, currentStreak);
+            const accuracy = Math.round((answers.filter(a => a.isCorrect).length / answers.length) * 100);
+            
+            document.getElementById('best-streak').textContent = bestStreak;
+            document.getElementById('current-streak').textContent = currentStreak;
+            document.getElementById('accuracy-rate').textContent = accuracy + '%';
+        }
+
+        function createCharts() {
+            const results = JSON.parse(localStorage.getItem('quizResults') || '[]');
+            const currentSession = JSON.parse(localStorage.getItem('currentQuizSession') || '{}');
+            
+            let latestResult = results[results.length - 1];
+            if (!latestResult && currentSession.userAnswers) {
+                latestResult = generateResultFromSession(currentSession);
+            }
+            
+            if (!latestResult) return;
+            
+            createPerformanceChart(latestResult);
+            createCategoryChart(latestResult);
+            
+            if (results.length > 1) {
+                createProgressChart(results);
+                document.getElementById('progress-chart-container').style.display = 'block';
+            }
+        }
+
+        function createPerformanceChart(result) {
+            const ctx = document.getElementById('performanceChart');
+            if (!ctx) return;
+
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Correct', 'Incorrect', 'Skipped'],
+                    datasets: [{
+                        data: [result.correct || 0, result.incorrect || 0, result.skipped || 0],
+                        backgroundColor: ['#28a745', '#dc3545', '#ffc107'],
+                        borderWidth: 0,
+                        cutout: '70%'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                usePointStyle: true,
+                                padding: 20
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function createCategoryChart(result) {
+            const ctx = document.getElementById('categoryChart');
+            if (!ctx || !result.categoryPerformance) return;
+
+            const categories = Object.keys(result.categoryPerformance);
+            const percentages = categories.map(cat => {
+                const perf = result.categoryPerformance[cat];
+                return Math.round((perf.correct / perf.total) * 100);
+            });
+
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: categories,
+                    datasets: [{
+                        data: percentages,
+                        backgroundColor: categories.map(() => 'rgba(102, 126, 234, 0.8)'),
+                        borderRadius: 8,
+                        borderSkipped: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100,
+                            ticks: {
+                                callback: value => value + '%'
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false }
+                    }
+                }
+            });
+        }
+
+        function createProgressChart(results) {
+            const ctx = document.getElementById('progressChart');
+            if (!ctx) return;
+
+            const labels = results.map((_, index) => `Quiz ${index + 1}`);
+            const scores = results.map(result => result.percentage);
+
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        data: scores,
+                        borderColor: '#667eea',
+                        backgroundColor: 'rgba(102, 126, 234, 0.1)',
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.4,
+                        pointBackgroundColor: '#667eea',
+                        pointRadius: 6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100,
+                            ticks: {
+                                callback: value => value + '%'
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false }
+                    }
+                }
+            });
+        }
+
+        function displayAchievements() {
+            const results = JSON.parse(localStorage.getItem('quizResults') || '[]');
+            const latest = results[results.length - 1] || generateResultFromSession(
+                JSON.parse(localStorage.getItem('currentQuizSession') || '{}')
+            );
+            
+            if (!latest) return;
+            
+            const achievementCard = document.getElementById('achievement-card');
+            let badge = '';
+            let message = '';
+            
+            if (latest.percentage >= 95) {
+                badge = '🏆 MASTER';
+                message = 'Outstanding! You\'ve mastered this topic!';
+                achievementCard.className = 'achievement-card master';
+            } else if (latest.percentage >= 85) {
+                badge = '🥇 EXCELLENT';
+                message = 'Great job! You\'re performing excellently!';
+                achievementCard.className = 'achievement-card excellent';
+            } else if (latest.percentage >= 70) {
+                badge = '🥈 GOOD';
+                message = 'Good work! You\'re on the right track!';
+                achievementCard.className = 'achievement-card good';
+            } else if (latest.percentage >= 50) {
+                badge = '🥉 AVERAGE';
+                message = 'Keep practicing! You can do better!';
+                achievementCard.className = 'achievement-card average';
+            } else {
+                badge = '📚 BEGINNER';
+                message = 'Don\'t worry! Everyone starts somewhere. Keep learning!';
+                achievementCard.className = 'achievement-card beginner';
+            }
+            
+            achievementCard.innerHTML = `
+                <div class="achievement-badge">${badge}</div>
+                <div class="achievement-message">${message}</div>
+            `;
+        }
+
+        function showImprovementSuggestions() {
+            const results = JSON.parse(localStorage.getItem('quizResults') || '[]');
+            const latest = results[results.length - 1] || generateResultFromSession(
+                JSON.parse(localStorage.getItem('currentQuizSession') || '{}')
+            );
+            
+            if (!latest) return;
+            
+            const suggestionsContainer = document.getElementById('suggestions-list');
+            const suggestions = [];
+            
+            if (latest.percentage < 70) {
+                suggestions.push('📖 Review basic concepts of Company Final Accounts');
+                suggestions.push('⏰ Take more time to read questions carefully');
+            }
+            
+            if (latest.categoryPerformance) {
+                Object.keys(latest.categoryPerformance).forEach(category => {
+                    const perf = latest.categoryPerformance[category];
+                    const percentage = (perf.correct / perf.total) * 100;
+                    if (percentage < 60) {
+                        suggestions.push(`🎯 Focus more on ${category} topics`);
+                    }
+                });
+            }
+            
+            if (suggestions.length === 0) {
+                suggestions.push('🌟 Excellent! Keep up the great work!');
+                suggestions.push('💪 Try increasing difficulty or question count');
+            }
+            
+            suggestionsContainer.innerHTML = suggestions.map(suggestion => 
+                `<div class="suggestion-item">${suggestion}</div>`
+            ).join('');
+        }
+
+        function displayHistory() {
+            const results = JSON.parse(localStorage.getItem('quizResults') || '[]');
+            if (results.length < 2) return;
+            
+            const historyContainer = document.getElementById('history-timeline');
+            historyContainer.innerHTML = results.slice(-5).reverse().map((result, index) => `
+                <div class="history-item">
+                    <div class="history-score">${result.percentage}%</div>
+                    <div class="history-details">
+                        <div class="history-date">${new Date(result.date).toLocaleDateString()}</div>
+                        <div class="history-stats">${result.correct}/${result.total} correct</div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function setupResultsEventListeners() {
+            document.getElementById('retake-quiz').addEventListener('click', () => {
+                window.location.href = 'index.html';
+            });
+            
+            document.getElementById('home-btn').addEventListener('click', () => {
+                window.location.href = 'index.html';
+            });
+            
+            document.getElementById('review-wrong').addEventListener('click', () => {
+                localStorage.setItem('reviewFilter', 'incorrect');
+                window.location.href = 'index.html#review';
+            });
+            
+            document.getElementById('share-results').addEventListener('click', () => {
+                shareResults();
+            });
+        }
+
+        function shareResults() {
+            const results = JSON.parse(localStorage.getItem('quizResults') || '[]');
+            const latest = results[results.length - 1] || generateResultFromSession(
+                JSON.parse(localStorage.getItem('currentQuizSession') || '{}')
+            );
+            
+            if (!latest) return;
+            
+            const shareText = `🎉 I scored ${latest.percentage}% in GSEB Commerce Quiz!\n\n` +
+                             `✅ Correct: ${latest.correct}\n` +
+                             `❌ Incorrect: ${latest.incorrect}\n` +
+                             `⏱️ Time: ${latest.timeTaken}\n\n` +
+                             `Try it yourself with Unify X Project!`;
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: 'My Quiz Results',
+                    text: shareText
+                });
+            } else {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    alert('Results copied to clipboard!');
+                });
+            }
+        }
+
+        function showNoResults() {
+            document.body.innerHTML = `
+                <div class="mobile-container">
+                    <div class="no-results">
+                        <h2>📊 No Results Found</h2>
+                        <p>Take a quiz first to see your results!</p>
+                        <button onclick="window.location.href='index.html'" class="start-btn">
+                            🚀 Take Your First Quiz
+                        </button>
+                    </div>
+                    <footer class="app-footer">
+                        <p>© 2025 Mangukiya Ved. All rights reserved.</p>
+                        <p>Powered by <strong>Unify X Project</strong></p>
+                    </footer>
+                </div>
+            `;
+        }
+
+        function calculateCategoryPerformance(answers) {
+            if (!answers) return {};
+            
+            const categories = {};
+            answers.forEach(answer => {
+                if (!categories[answer.category]) {
+                    categories[answer.category] = { correct: 0, total: 0 };
+                }
+                categories[answer.category].total++;
+                if (answer.isCorrect) {
+                    categories[answer.category].correct++;
+                }
+            });
+            return categories;
+        }
+    </script>
+
+    <style>
+        /* Additional styles for enhanced results page */
+        .performance-overview {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .score-showcase {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .main-score {
+            text-align: center;
+        }
+
+        .main-score span {
+            font-size: 3rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .score-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .performance-ring {
+            position: relative;
+        }
+
+        .ring-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            font-weight: bold;
+            color: #667eea;
+            background: white;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quick-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255,255,255,0.1);
+            padding: 12px;
+            border-radius: 12px;
+        }
+
+        .stat-icon {
+            font-size: 1.5rem;
+        }
+
+        .stat-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-number {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        .achievement-card {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .achievement-card.master {
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+            color: #8b4513;
+        }
+
+        .achievement-card.excellent {
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: white;
+        }
+
+        .achievement-card.good {
+            background: linear-gradient(135deg, #007bff, #6610f2);
+            color: white;
+        }
+
+        .achievement-card.average {
+            background: linear-gradient(135deg, #ffc107, #fd7e14);
+            color: #212529;
+        }
+
+        .achievement-card.beginner {
+            background: linear-gradient(135deg, #6c757d, #adb5bd);
+            color: white;
+        }
+
+        .achievement-badge {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .achievement-message {
+            font-size: 1rem;
+        }
+
+        .analysis-section {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .category-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .category-name {
+            font-weight: 600;
+            min-width: 100px;
+        }
+
+        .category-progress {
+            flex: 1;
+            margin: 0 15px;
+        }
+
+        .category-bar {
+            height: 8px;
+            background: #e9ecef;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .category-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: width 0.5s ease;
+        }
+
+        .category-percentage {
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        .streak-analysis {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .streak-item {
+            text-align: center;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .streak-label {
+            display: block;
+            font-size: 0.8rem;
+            color: #6c757d;
+            margin-bottom: 5px;
+        }
+
+        .streak-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .charts-section {
+            margin-bottom: 20px;
+        }
+
+        .chart-container {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .chart-container h4 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .chart-container canvas {
+            max-height: 250px !important;
+        }
+
+        .improvement-section {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .suggestions-list {
+            margin-top: 15px;
+        }
+
+        .suggestion-item {
+            background: #e3f2fd;
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 8px;
+            border-left: 4px solid #2196f3;
+        }
+
+        .action-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .action-card {
+            background: white;
+            border: none;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .action-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .action-icon {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .action-text {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .history-section {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .history-timeline {
+            margin-top: 15px;
+        }
+
+        .history-item {
+            display: flex;
+            align-items: center;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .history-score {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+            min-width: 60px;
+        }
+
+        .history-details {
+            margin-left: 15px;
+        }
+
+        .history-date {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .history-stats {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 50px 20px;
+            background: white;
+            border-radius: 15px;
+            margin: 20px;
+        }
+
+        .no-results h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .no-results p {
+            color: #6c757d;
+            margin-bottom: 25px;
+        }
+
+        #progress-circle {
+            transition: stroke-dashoffset 1s ease;
+        }
+    </style>
+    </body>
+</html>

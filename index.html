@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unify X Project - GSEB Commerce Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body>
+    <div class="mobile-container">
+        <!-- Header with Branding -->
+        <header class="brand-header">
+            <div class="brand-logo">
+                <img src="logo.png" alt="Unify X Project" class="logo-circle">
+                <div class="brand-text">
+                    <h1>Unify X Project</h1>
+                    <p>by Ved Mangukiya</p>
+                </div>
+            </div>
+            <div class="quiz-title">
+                <h2>📚 GSEB Commerce Quiz</h2>
+                <span>Company Final Accounts</span>
+            </div>
+        </header>
+
+        <!-- Quiz Settings Panel -->
+        <div id="settings-panel" class="mobile-card">
+            <div class="settings-header">
+                <h3>🎯 Customize Your Quiz</h3>
+            </div>
+            
+            <div class="settings-grid">
+                <!-- Question Count -->
+                <div class="setting-group">
+                    <label>📝 Number of Questions</label>
+                    <div class="input-group">
+                        <input type="number" id="custom-question-count" min="1" max="1000" value="20" placeholder="Enter number">
+                        <div class="quick-options">
+                            <button class="quick-btn" onclick="setQuickQuestion(10)">10</button>
+                            <button class="quick-btn" onclick="setQuickQuestion(25)">25</button>
+                            <button class="quick-btn" onclick="setQuickQuestion(50)">50</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timer Settings -->
+                <div class="setting-group">
+                    <label>⏱️ Timer (seconds per question)</label>
+                    <div class="input-group">
+                        <input type="number" id="timer-seconds" min="5" max="300" value="0" placeholder="0 = No timer">
+                        <div class="quick-options">
+                            <button class="quick-btn" onclick="setQuickTimer(15)">15s</button>
+                            <button class="quick-btn" onclick="setQuickTimer(30)">30s</button>
+                            <button class="quick-btn" onclick="setQuickTimer(60)">60s</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advanced Options -->
+                <div class="setting-group">
+                    <label>⚡ Quiz Options</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="negative-marking">
+                            <span class="checkmark"></span>
+                            Negative Marking (-2 points)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="shuffle-questions" checked>
+                            <span class="checkmark"></span>
+                            Shuffle Questions
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="shuffle-options" checked>
+                            <span class="checkmark"></span>
+                            Shuffle Answer Options
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="instant-feedback" checked>
+                            <span class="checkmark"></span>
+                            Instant Feedback
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Difficulty & Category -->
+                <div class="setting-group">
+                    <label>🎲 Focus Category</label>
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="Profit & Loss">Profit & Loss Only</option>
+                        <option value="Balance Sheet">Balance Sheet Only</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="start-section">
+                <button id="start-quiz-btn" class="start-btn">
+                    🚀 Start Quiz
+                </button>
+                <button id="continue-quiz-btn" class="continue-btn" style="display: none;">
+                    ▶️ Continue Quiz
+                </button>
+            </div>
+        </div>
+
+        <!-- Quiz Interface -->
+        <div id="quiz-interface" class="quiz-container" style="display: none;">
+            <!-- Quiz Header -->
+            <div class="quiz-header-bar">
+                <div class="quiz-info">
+                    <span id="question-counter">Q1/20</span>
+                    <span id="timer-display" class="timer" style="display: none;">⏱️ 30</span>
+                </div>
+                <div class="quiz-score">
+                    <span id="live-score">Score: 0</span>
+                    <div class="score-multiplier" id="score-multiplier" style="display: none;">×2</div>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <div class="progress-percentage" id="progress-percentage">0%</div>
+            </div>
+
+            <!-- Question Card -->
+            <div id="question-card" class="question-card">
+                <div class="question-header">
+                    <span class="category-badge" id="category-badge">Category</span>
+                    <div class="difficulty-indicator" id="difficulty-indicator">
+                        <span class="difficulty-stars">⭐⭐⭐</span>
+                    </div>
+                </div>
+                
+                <div class="question-content">
+                    <h3 id="question-text">Question will appear here...</h3>
+                </div>
+
+                <div id="options-container" class="options-grid">
+                    <!-- Options will be populated by JavaScript -->
+                </div>
+
+                <div class="question-actions">
+                    <button id="pause-btn" class="action-btn pause-btn">⏸️ Pause</button>
+                    <button id="skip-btn" class="action-btn skip-btn">⏭️ Skip</button>
+                    <button id="next-btn" class="action-btn next-btn" style="display: none;">Next ➡️</button>
+                    <button id="stop-quiz-btn" class="action-btn stop-btn">🛑 Stop Quiz</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pause Screen -->
+        <div id="pause-screen" class="pause-container" style="display: none;">
+            <div class="pause-card">
+                <h2>⏸️ Quiz Paused</h2>
+                <div class="pause-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="pause-score">0</span>
+                        <span class="stat-label">Current Score</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="pause-progress">0/20</span>
+                        <span class="stat-label">Progress</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="pause-time">--:--</span>
+                        <span class="stat-label">Time Elapsed</span>
+                    </div>
+                </div>
+                <div class="pause-actions">
+                    <button id="resume-btn" class="resume-btn">▶️ Resume Quiz</button>
+                    <button id="save-exit-btn" class="save-btn">💾 Save & Exit</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Complete Screen -->
+        <div id="quiz-complete" class="complete-container" style="display: none;">
+            <div class="complete-card">
+                <div class="celebration">🎉</div>
+                <h2>Quiz Complete!</h2>
+                <div class="final-score-display">
+                    <div class="score-circle">
+                        <span id="final-percentage">0%</span>
+                    </div>
+                    <div class="score-details">
+                        <p id="final-score-text">0/0 Points</p>
+                        <p id="final-accuracy">0/0 Correct</p>
+                        <p id="final-time">Time: --:--</p>
+                    </div>
+                </div>
+                <div class="performance-badge" id="performance-badge">
+                    <!-- Dynamic performance badge -->
+                </div>
+                <div class="complete-actions">
+                    <button id="view-results-btn" class="results-btn">📊 View Results</button>
+                    <button id="review-answers-btn" class="review-btn">📝 Review Answers</button>
+                    <button id="new-quiz-btn" class="new-quiz-btn">🔄 New Quiz</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Review Mode -->
+        <div id="review-mode" class="review-container" style="display: none;">
+            <div class="review-header">
+                <h3>📝 Answer Review</h3>
+                <button id="back-to-home-btn" class="back-btn">🏠 Home</button>
+            </div>
+            <div class="review-filter">
+                <button class="filter-btn active" onclick="filterReview('all')">All</button>
+                <button class="filter-btn" onclick="filterReview('correct')">✅ Correct</button>
+                <button class="filter-btn" onclick="filterReview('incorrect')">❌ Incorrect</button>
+                <button class="filter-btn" onclick="filterReview('skipped')">⏭️ Skipped</button>
+            </div>
+            <div id="review-questions" class="review-list">
+                <!-- Review questions will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Loading Screen -->
+        <div id="loading" class="loading-screen">
+            <div class="loading-animation">
+                <div class="spinner"></div>
+                <h3>Loading Questions...</h3>
+                <p>Preparing your personalized quiz</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>© 2025 Mangukiya Ved. All rights reserved.</p>
+            <p>Powered by <strong>Unify X Project</strong></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
